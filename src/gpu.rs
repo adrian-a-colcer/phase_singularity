@@ -19,7 +19,6 @@ impl Gpu {
             ..Default::default()
         });
 
-        // surface first, so the adapter we get can present to this window
         let surface = instance.create_surface(window.clone())?;
         let adapter = instance
             .request_adapter(&wgpu::RequestAdapterOptions {

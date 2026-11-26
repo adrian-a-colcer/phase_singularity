@@ -7,9 +7,9 @@ authors = ["Adrian Colcer"]
 [dependencies]
 anyhow = "1.0.99"
 bytemuck = { version = "1.23.2", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 env_logger = "0.11.8"
 flume = "0.11"
-image = { version = "0.25", default-features = false, features = ["png"] }
 log = "0.4.28"
 pollster = "0.4.0"
 wgpu = "25.0"
